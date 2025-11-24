@@ -1,0 +1,14 @@
+# Python Junk
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Node/React Junk
+node_modules/
+dist/
+.DS_Store
+
+# Agent Data (Don't upload your local output)
+backend/results/
+chroma_db/
